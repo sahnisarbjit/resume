@@ -16,20 +16,19 @@ links:
 sections:
   - heading: Summary
     body: >
-      Engineering leader and former CTO with 13+ years of experience architecting
+      CTO & Engineering leader with 13+ years of experience architecting
       and scaling high-traffic content and e-commerce platforms on AWS. Led
       engineering teams of up to 10 and directed technology for a 30+ site
       portfolio serving millions of monthly users. Delivers sub-second page
       loads through multi-layer caching, maintains a disciplined weekly release
       cadence with minimal production incidents, and applies AI across code
-      review, development, testing and design. Hands-on expertise in React,
-      TypeScript, Node.js, PHP and serverless AWS.
+      review, development, testing and design.
 
   - heading: Work Experience
     roles:
-      - title: Senior Consultant
-        company: Webedia
-        dates: March 2025 – Present
+      - title: Chief Technology Officer
+        company: Webedia (Contractual via Klaas Naaijkens)
+        dates: March 2025 – December 2026
         context: Transitioned to Webedia following the merger of Local Verticals into the group.
         bullets:
           - label: Platform integration
